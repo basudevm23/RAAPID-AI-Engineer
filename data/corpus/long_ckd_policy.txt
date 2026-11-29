@@ -1,0 +1,85 @@
+Synthetic comprehensive chronic kidney disease risk adjustment policy.
+
+Purpose and scope
+
+This policy governs synthetic coding guidance for chronic kidney disease in risk adjustment review. It applies to documents from primary care, nephrology, emergency care, dialysis, and laboratory systems. The policy is not a substitute for clinician judgment and is limited to information in the patient's record. It describes documentation conditions for a current chronic kidney disease diagnosis, renal failure, and dialysis status. It does not establish a diagnosis solely from a laboratory value shown in isolation.
+
+Definition of chronic kidney disease
+
+Chronic kidney disease is a persistent disorder of kidney structure or function. For current risk adjustment reporting, the record should demonstrate chronicity and an ongoing clinical assessment. A diagnosis listed only in a problem list may need supporting interpretation from the encounter's assessment and plan. The reviewer should distinguish chronic kidney disease from acute kidney injury, transient dehydration, or laboratory abnormalities that may reverse. The diagnosis should be consistent with renal history and longitudinal laboratory evidence.
+
+Evidence of chronicity
+
+Acceptable evidence includes repeated eGFR measurements showing persistent reduction, a urine albumin finding sustained over time, or a clinician's assessment that chronic kidney disease is active. A single low eGFR can support evaluation but should not independently establish chronic kidney disease in every context. Creatinine, eGFR, and albuminuria should be interpreted together. The reviewer should not infer stage from a measurement if the stage is not clinically documented or cannot be supported by repeated findings. Encounter documentation should address management, monitoring, or the renal diagnosis itself.
+
+Active diagnosis and encounter requirements
+
+An active assessment should identify chronic kidney disease and explain a care plan. Valid examples include medication monitoring, laboratory follow-up, nephrology referral, hypertension management, or dietary and risk-factor counseling. A note that mentions "history of CKD" may indicate prior disease, but it does not by itself confirm that CKD is managed in the current encounter. A resolved renal issue and chronic kidney disease are separate concepts. The clinician must not describe a suspected but unconfirmed renal condition as established for coding.
+
+Stage classification
+
+Stage 3a is supported when documentation identifies stage 3a or repeated eGFR findings fall in the 45 to 59 mL/min/1.73 m2 range in an otherwise established chronic context. Stage 3b generally falls in the 30 to 44 range, stage 4 in the 15 to 29 range, and stage 5 in the below-15 range. Ranges should not replace explicit clinician diagnosis or be used when acute illness may affect renal function. When the record supplies conflicting stages, the current clinician assessment has priority over a generic category inferred from a lab range.
+
+Diabetic kidney disease
+
+The presence of diabetes and kidney disease does not automatically confirm diabetic kidney disease. The record should identify a causal or comorbid association through the clinician's assessment. Examples include "diabetic nephropathy," "diabetic kidney disease," or "CKD due to diabetes." If CKD is documented only as an independent problem beside diabetes, the reviewer should avoid assigning a more specific diabetic renal diagnosis without supporting language. Proteinuria or albuminuria may strengthen a renal documentation picture, but it does not establish diabetic etiology by itself.
+
+Acute kidney injury
+
+Acute kidney injury is not automatically chronic kidney disease. Improvement in creatinine and resolution of kidney stress factors may indicate a transient acute process. The policy requires explicit evidence that kidney impairment persists before suggesting chronic CKD. If a note includes both acute kidney injury and CKD, the reviewer should not merge them into a single diagnosis unless the record establishes the relationship. Hospital discharge language should be compared with outpatient follow-up because acute and chronic diagnoses can coexist with different management needs.
+
+Renal failure and dialysis
+
+Renal failure is a broader and more severe concept than stage 3 CKD. The record should support renal failure through clinician diagnosis and related treatment or monitoring. Dialysis status requires documented dialysis therapy, a dialysis plan, or a dialysis procedure. A patient who is awaiting dialysis or discussing dialysis is not necessarily on dialysis. The reviewer should not infer dialysis from chronic kidney disease alone, a nephrology referral, or future planning language.
+
+Missing laboratory values
+
+When a laboratory result is absent, pending, or not available in the supplied material, no numeric conclusion should be invented. Phrases such as "lab pending," "result unknown," or "not yet available" indicate missing evidence. A value inferred from a previous encounter should not be presented as the current result. The response should state the missing information or mark the question for human review. This protection applies to creatinine, eGFR, potassium, sodium, and urine albumin findings.
+
+Rule-out and suspected diagnoses
+
+Unconfirmed diagnoses are not established diagnoses. A phrase such as "rule out," "evaluate for," "suspected," or "differential" means the diagnosis has not been confirmed. Negative testing should not be converted into a positive diagnosis. If a clinician later confirms the condition, the later assessment must state or imply an active diagnosis. A review that only repeats the suspicion is not sufficient for a confirmed coding conclusion.
+
+Documentation quality
+
+Documentation should be internally consistent across the assessment, active problems, treatment plan, and recent laboratory evidence. Contradictions require clarification rather than a single automatic choice. For example, a record that describes CKD in an assessment but later marks it resolved should be escalated for clinician review. A canceled medication, discontinued nephrology follow-up, or missing laboratory trend should not be treated as proof of disease resolution.
+
+Dates and measurement validity
+
+Coders should preserve encounter dates and measurement dates. A historical lab finding should not be presented as current. A result measured during acute hospitalization may not represent outpatient baseline kidney function. Multiple measurements should be checked for timing, units, and whether the values describe blood pressure, creatinine, or eGFR. The policy does not authorize extrapolating a missing current value from an earlier measurement.
+
+Comorbidity and medication context
+
+ACE inhibitors or angiotensin receptor blockers may be used in CKD management but do not prove kidney disease on their own. Nephrology referral may reflect CKD concern or another renal question. Laboratory monitoring may support active management but still requires a diagnosis in the clinician's assessment. When medication changes are documented, the current indication should be stated when possible.
+
+Human review triggers
+
+Human review is required when evidence is conflicting, incomplete, or dependent on clinical judgment. Human review is also required when the record contains a rule-out diagnosis, unconfirmed renal failure, uncertain dialysis status, or missing current laboratory values needed for the answer. A final payer or patient-care decision should not be made solely from this synthetic policy review.
+
+Exclusions
+
+The policy does not cover real patient records, emergency treatment decisions, medication prescriptions, or payer appeals. It does not address molecular kidney disease or rare renal syndromes absent from the supplied source. The reviewer must use only the supplied corpus and must not supplement the answer with knowledge from outside the source set.
+
+Review sequence
+
+The synthetic review sequence begins by identifying the renal diagnosis stated in the assessment. The reviewer then checks whether the diagnosis is current, chronic, unconfirmed, or historical. A problem-list entry alone should not end the review. The next step is to compare the diagnosis with renal laboratory measurements and with the management plan. If no assessment supports an active kidney disorder, the reviewer should avoid adding a renal code even if a low eGFR appears in the laboratory section.
+
+The reviewer should record whether eGFR and creatinine measurements agree with each other. A transient creatinine elevation during dehydration may not establish CKD. Similarly, an isolated urine albumin-to-creatinine ratio does not determine CKD stage. When longitudinal data are available, the current stage should reflect repeated and clinically interpreted measurements rather than a single admission value.
+
+Documentation conflicts
+
+Conflicting documents are escalated for clinician interpretation. An outpatient note may describe stable CKD while a hospital note describes acute kidney injury. The correct result depends on the discharge and follow-up assessments. A dialysis worksheet may indicate a scheduled procedure even if the patient's dialysis status is not confirmed. A dietitian note may discuss renal nutrition without establishing renal failure.
+
+The reviewer should distinguish a medication stop from disease resolution. A pause in an ACE inhibitor may reflect hyperkalemia or acute illness rather than recovery of kidney function. A referral to nephrology may indicate specialty evaluation, monitoring, or an unclear diagnosis. None of those facts alone establish every CKD category.
+
+Coding conservatism
+
+When a renal diagnosis is supported by clear clinician language and longitudinal evidence, it may be included in a suggested output. When it is only a laboratory possibility or a rule-out phrase, the correct disposition is low confidence or human review. The policy prefers an incomplete answer to an unsupported answer. It is safer to identify missing evidence than to infer an exact stage or dialysis status from unrelated context.
+
+Measurement context
+
+The source should identify the date and clinical setting of a renal laboratory result. An eGFR obtained during a hospital admission can differ from an outpatient baseline. A potassium value does not determine CKD stage. Creatinine units and laboratory reference ranges may vary by source system. Any current-result claim should be tied to a retrieved chunk that contains the value.
+
+Clinician review checklist
+
+Human reviewers should verify the current assessment, CKD stage, renal comorbidities, dialysis status, laboratory timing, and contradictory historical statements. They should confirm whether the rule-out is now confirmed and whether a missing laboratory result has since become available. Before a real payer or patient-care use, a clinician or qualified reviewer should authorize the conclusion and resolve any uncertainty.

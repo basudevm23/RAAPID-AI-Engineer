@@ -1,0 +1,5 @@
+Synthetic payer immunization policy.
+
+Coverage for influenza immunization requires administration of an age-appropriate vaccine during the plan year. A claim for a stock-only vaccine is not sufficient without the date of administration and a valid administration code.
+
+The policy excludes home-administered or patient-reported vaccines when no clinician record is available. A clinician statement that a patient will receive vaccination later is not evidence of an already completed immunization.

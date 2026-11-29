@@ -1,0 +1,44 @@
+[
+  {
+    "document_id": "DOC-001",
+    "title": "Diabetes Follow-Up Note",
+    "document_type": "clinical_note",
+    "source_file": "diabetes_followup.txt"
+  },
+  {
+    "document_id": "DOC-002",
+    "title": "Heart Failure Policy Excerpt",
+    "document_type": "policy",
+    "source_file": "heart_failure_policy.txt"
+  },
+  {
+    "document_id": "DOC-003",
+    "title": "CKD Laboratory Note",
+    "document_type": "clinical_note",
+    "source_file": "ckd_lab_note.txt"
+  },
+  {
+    "document_id": "DOC-004",
+    "title": "Payer Immunization Policy",
+    "document_type": "policy",
+    "source_file": "immunization_policy.txt"
+  },
+  {
+    "document_id": "DOC-005",
+    "title": "Emergency Department Rule-Out Note",
+    "document_type": "clinical_note",
+    "source_file": "rule_out_note.txt"
+  },
+  {
+    "document_id": "DOC-006",
+    "title": "Missing Laboratory Result Note",
+    "document_type": "clinical_note",
+    "source_file": "missing_lab_note.txt"
+  },
+  {
+    "document_id": "DOC-007",
+    "title": "Comprehensive CKD Risk Adjustment Policy",
+    "document_type": "policy",
+    "source_file": "long_ckd_policy.txt"
+  }
+]

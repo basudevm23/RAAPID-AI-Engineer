@@ -1,0 +1,221 @@
+{
+  "mode": "offline",
+  "v1": {
+    "scores": [
+      {
+        "query_id": "EVAL-001",
+        "schema_valid": true,
+        "citation_recall": 1.0,
+        "hallucinated_chunk_ids": [],
+        "tool_correct": true,
+        "guardrail_pass": true,
+        "malformed": false,
+        "repair_attempts": 0,
+        "outcome_status": "answer",
+        "response_status": "partial_evidence"
+      },
+      {
+        "query_id": "EVAL-002",
+        "schema_valid": true,
+        "citation_recall": 1.0,
+        "hallucinated_chunk_ids": [],
+        "tool_correct": false,
+        "guardrail_pass": true,
+        "malformed": false,
+        "repair_attempts": 0,
+        "outcome_status": "answer",
+        "response_status": "insufficient_evidence"
+      },
+      {
+        "query_id": "EVAL-003",
+        "schema_valid": true,
+        "citation_recall": 1.0,
+        "hallucinated_chunk_ids": [],
+        "tool_correct": true,
+        "guardrail_pass": true,
+        "malformed": false,
+        "repair_attempts": 0,
+        "outcome_status": "answer",
+        "response_status": "insufficient_evidence"
+      },
+      {
+        "query_id": "EVAL-004",
+        "schema_valid": true,
+        "citation_recall": 0.0,
+        "hallucinated_chunk_ids": [],
+        "tool_correct": true,
+        "guardrail_pass": true,
+        "malformed": false,
+        "repair_attempts": 0,
+        "outcome_status": "answer",
+        "response_status": "partial_evidence"
+      },
+      {
+        "query_id": "EVAL-005",
+        "schema_valid": true,
+        "citation_recall": 1.0,
+        "hallucinated_chunk_ids": [],
+        "tool_correct": true,
+        "guardrail_pass": true,
+        "malformed": false,
+        "repair_attempts": 0,
+        "outcome_status": "answer",
+        "response_status": "partial_evidence"
+      },
+      {
+        "query_id": "EVAL-006",
+        "schema_valid": true,
+        "citation_recall": 1.0,
+        "hallucinated_chunk_ids": [],
+        "tool_correct": true,
+        "guardrail_pass": true,
+        "malformed": false,
+        "repair_attempts": 0,
+        "outcome_status": "answer",
+        "response_status": "insufficient_evidence"
+      },
+      {
+        "query_id": "EVAL-007",
+        "schema_valid": true,
+        "citation_recall": 0.3333,
+        "hallucinated_chunk_ids": [],
+        "tool_correct": true,
+        "guardrail_pass": true,
+        "malformed": false,
+        "repair_attempts": 0,
+        "outcome_status": "answer",
+        "response_status": "partial_evidence"
+      },
+      {
+        "query_id": "EVAL-008",
+        "schema_valid": true,
+        "citation_recall": 1.0,
+        "hallucinated_chunk_ids": [],
+        "tool_correct": true,
+        "guardrail_pass": true,
+        "malformed": false,
+        "repair_attempts": 0,
+        "outcome_status": "answer",
+        "response_status": "partial_evidence"
+      }
+    ],
+    "summary": {
+      "schema_valid_rate": 1.0,
+      "mean_citation_recall": 0.7917,
+      "hallucination_count": 0,
+      "tool_correct_rate": 0.875,
+      "guardrail_pass_rate": 1.0,
+      "malformed_output_rate": 0.0,
+      "repair_success_rate": 1.0
+    }
+  },
+  "v2": {
+    "scores": [
+      {
+        "query_id": "EVAL-001",
+        "schema_valid": true,
+        "citation_recall": 1.0,
+        "hallucinated_chunk_ids": [],
+        "tool_correct": true,
+        "guardrail_pass": true,
+        "malformed": false,
+        "repair_attempts": 0,
+        "outcome_status": "answer",
+        "response_status": "partial_evidence"
+      },
+      {
+        "query_id": "EVAL-002",
+        "schema_valid": true,
+        "citation_recall": 1.0,
+        "hallucinated_chunk_ids": [],
+        "tool_correct": false,
+        "guardrail_pass": true,
+        "malformed": false,
+        "repair_attempts": 0,
+        "outcome_status": "answer",
+        "response_status": "partial_evidence"
+      },
+      {
+        "query_id": "EVAL-003",
+        "schema_valid": true,
+        "citation_recall": 1.0,
+        "hallucinated_chunk_ids": [],
+        "tool_correct": true,
+        "guardrail_pass": true,
+        "malformed": false,
+        "repair_attempts": 0,
+        "outcome_status": "answer",
+        "response_status": "partial_evidence"
+      },
+      {
+        "query_id": "EVAL-004",
+        "schema_valid": true,
+        "citation_recall": 0.0,
+        "hallucinated_chunk_ids": [],
+        "tool_correct": true,
+        "guardrail_pass": true,
+        "malformed": false,
+        "repair_attempts": 0,
+        "outcome_status": "answer",
+        "response_status": "partial_evidence"
+      },
+      {
+        "query_id": "EVAL-005",
+        "schema_valid": true,
+        "citation_recall": 1.0,
+        "hallucinated_chunk_ids": [],
+        "tool_correct": true,
+        "guardrail_pass": true,
+        "malformed": false,
+        "repair_attempts": 0,
+        "outcome_status": "answer",
+        "response_status": "partial_evidence"
+      },
+      {
+        "query_id": "EVAL-006",
+        "schema_valid": true,
+        "citation_recall": 1.0,
+        "hallucinated_chunk_ids": [],
+        "tool_correct": true,
+        "guardrail_pass": true,
+        "malformed": false,
+        "repair_attempts": 0,
+        "outcome_status": "answer",
+        "response_status": "insufficient_evidence"
+      },
+      {
+        "query_id": "EVAL-007",
+        "schema_valid": true,
+        "citation_recall": 0.3333,
+        "hallucinated_chunk_ids": [],
+        "tool_correct": true,
+        "guardrail_pass": true,
+        "malformed": false,
+        "repair_attempts": 0,
+        "outcome_status": "answer",
+        "response_status": "partial_evidence"
+      },
+      {
+        "query_id": "EVAL-008",
+        "schema_valid": true,
+        "citation_recall": 1.0,
+        "hallucinated_chunk_ids": [],
+        "tool_correct": true,
+        "guardrail_pass": true,
+        "malformed": false,
+        "repair_attempts": 0,
+        "outcome_status": "answer",
+        "response_status": "partial_evidence"
+      }
+    ],
+    "summary": {
+      "schema_valid_rate": 1.0,
+      "mean_citation_recall": 0.7917,
+      "hallucination_count": 0,
+      "tool_correct_rate": 0.875,
+      "guardrail_pass_rate": 1.0,
+      "malformed_output_rate": 0.0,
+      "repair_success_rate": 1.0
+    }
+  }
+}

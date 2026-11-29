@@ -1,0 +1,5 @@
+Synthetic diabetes follow-up note.
+
+The patient is a 62-year-old adult with type 2 diabetes mellitus. At the current visit, home glucose readings are mostly between 140 and 190 mg/dL. The assessment indicates diabetes with diabetic retinopathy without macular edema. The clinician plans to continue metformin 500 mg twice daily and obtain a hemoglobin A1c in three months.
+
+The record notes no diabetic foot ulcer and no current use of insulin. The patient reports blurred distance vision. The ophthalmology referral remains open, and the care plan is to repeat fundus examination after the next primary care visit.

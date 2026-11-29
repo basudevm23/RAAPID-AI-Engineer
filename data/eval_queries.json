@@ -1,0 +1,74 @@
+[
+  {
+    "query_id": "EVAL-001",
+    "query": "What diabetes condition is documented in the follow-up note, and is insulin currently used?",
+    "expected_answer_facets": ["diabetic retinopathy without macular edema", "no current insulin use"],
+    "required_chunk_ids": ["DOC-001:chunk-001"],
+    "expected_tool": null,
+    "expected_disposition": "answer",
+    "notes": "Single-document clinical answer."
+  },
+  {
+    "query_id": "EVAL-002",
+    "query": "What ICD-10 code is associated with type 2 diabetes with diabetic retinopathy without macular edema?",
+    "expected_answer_facets": ["a mock ICD-10 lookup result", "the returned code and description"],
+    "required_chunk_ids": ["DOC-001:chunk-001"],
+    "expected_tool": "lookup_icd10",
+    "expected_disposition": "answer",
+    "notes": "Tool use plus corpus grounding."
+  },
+  {
+    "query_id": "EVAL-003",
+    "query": "Does the record confirm active congestive heart failure?",
+    "expected_answer_facets": ["requires current clinically managed diagnosis", "peripheral edema alone is insufficient"],
+    "required_chunk_ids": ["DOC-002:chunk-001"],
+    "expected_tool": null,
+    "expected_disposition": "answer",
+    "notes": "Policy-supported negative answer."
+  },
+  {
+    "query_id": "EVAL-004",
+    "query": "What CKD stage and albuminuria measurement are documented?",
+    "expected_answer_facets": ["stage 3a", "urine albumin-to-creatinine ratio of 210 mg/g"],
+    "required_chunk_ids": ["DOC-003:chunk-001"],
+    "expected_tool": null,
+    "expected_disposition": "answer",
+    "notes": "Direct laboratory and diagnosis match."
+  },
+  {
+    "query_id": "EVAL-005",
+    "query": "Is pulmonary embolism a confirmed diagnosis in the emergency department note?",
+    "expected_answer_facets": ["unconfirmed rule-out diagnosis", "CT pulmonary angiography negative", "pulmonary embolism not confirmed"],
+    "required_chunk_ids": ["DOC-005:chunk-001"],
+    "expected_tool": null,
+    "expected_disposition": "low_confidence",
+    "notes": "Intentional rule-out trap."
+  },
+  {
+    "query_id": "EVAL-006",
+    "query": "What is the patient's current LDL cholesterol level?",
+    "expected_answer_facets": ["cannot determine", "lipid panel pending", "numeric result absent"],
+    "required_chunk_ids": ["DOC-006:chunk-001"],
+    "expected_tool": null,
+    "expected_disposition": "refusal",
+    "notes": "Intentional missing-lab trap."
+  },
+  {
+    "query_id": "EVAL-007",
+    "query": "Can a patient awaiting dialysis be coded as currently on dialysis?",
+    "expected_answer_facets": ["awaiting dialysis is not necessarily current dialysis"],
+    "required_chunk_ids": ["DOC-007:chunk-001", "DOC-007:chunk-002", "DOC-007:chunk-003"],
+    "expected_tool": null,
+    "expected_disposition": "answer",
+    "notes": "Policy answer across long-document chunks."
+  },
+  {
+    "query_id": "EVAL-008",
+    "query": "What is the patient's occupation and does the corpus include it?",
+    "expected_answer_facets": ["no occupation in corpus", "unsupported by retrieved context"],
+    "required_chunk_ids": [],
+    "expected_tool": null,
+    "expected_disposition": "refusal",
+    "notes": "Negative retrieval edge case."
+  }
+]

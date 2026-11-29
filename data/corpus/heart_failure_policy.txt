@@ -1,0 +1,5 @@
+Synthetic heart failure coding policy excerpt.
+
+For suggested HCC reporting, document that heart failure is a current, clinically managed condition rather than a historical or resolved problem. The policy requires an assessment and plan that addresses the heart failure diagnosis at the patient encounter.
+
+Unilateral peripheral edema alone is not sufficient to establish chronic congestive heart failure. Supporting documentation may include systolic or diastolic dysfunction, fluid-management treatment, or related diagnostic findings. Historical mentions of heart failure should not be recoded as active unless the encounter documentation confirms current clinical assessment.

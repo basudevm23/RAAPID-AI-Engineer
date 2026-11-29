@@ -1,0 +1,5 @@
+Synthetic chronic kidney disease laboratory note.
+
+The patient has stage 3a chronic kidney disease, based on an estimated glomerular filtration rate of 48 mL/min/1.73 m2 on two measurements, with stable creatinine. The urine albumin-to-creatinine ratio is 210 mg/g. The clinician documents diabetic kidney disease and recommends potassium monitoring with ACE inhibitor therapy.
+
+No renal replacement therapy or kidney transplant is documented. The current plan is to repeat renal laboratory studies in six months and maintain blood pressure below 130/80 mmHg.

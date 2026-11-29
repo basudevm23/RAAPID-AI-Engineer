@@ -1,0 +1,5 @@
+Synthetic laboratory follow-up note.
+
+The clinician requested a fasting lipid panel and a potassium measurement. The lipid panel is documented as pending and no numeric cholesterol or triglyceride value appears in the available record. The potassium value is also absent from the laboratory section.
+
+The note does not permit an answer about the patient's LDL cholesterol level or the most recent potassium result. The follow-up plan is to review the laboratory results when they become available.

@@ -1,0 +1,5 @@
+Synthetic emergency department rule-out note.
+
+The emergency department assessment says "pulmonary embolism to rule out." The patient has pleuritic chest pain and tachycardia. Computed tomography pulmonary angiography was negative for pulmonary embolism. The discharge assessment documents chest pain and sinus tachycardia, not confirmed pulmonary embolism.
+
+The clinician writes that pulmonary embolism was considered but remains an unconfirmed differential diagnosis. The note should not represent pulmonary embolism as a confirmed active diagnosis.
